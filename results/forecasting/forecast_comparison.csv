@@ -1,0 +1,4 @@
+method,hit_rate_pct,alarm_area_pct,events_hit,events_total
+Random Forest,83.19,43.88,584,702
+DBSCAN (cluster training),100.0,85.91,702,702
+HDBSCAN (cluster training),91.88,62.73,645,702

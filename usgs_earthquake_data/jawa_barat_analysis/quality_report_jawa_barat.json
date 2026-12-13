@@ -1,0 +1,25 @@
+{
+  "source": "USGS FDSN Earthquake Catalog",
+  "generated_at_utc": "2026-11-05T14:18:01.606608+00:00",
+  "region": "West Java, Indonesia",
+  "period": "1900-01-01 to 2026-12-31",
+  "boundary_file": "C:\\S2\\TESIS\\DATA GEMPA\\usgs_earthquake_data\\jawa_barat_boundary.geojson",
+  "global_records_scanned": 4911355,
+  "regional_records": 365,
+  "unique_event_ids": 365,
+  "duplicate_ids_in_output": 0,
+  "magnitude": {
+    "valid_records": 353,
+    "minimum": 0.0,
+    "maximum": 6.5,
+    "mean": 4.5373654390934846
+  },
+  "depth": {
+    "valid_records": 365,
+    "minimum_km": 1.41,
+    "maximum_km": 329.6,
+    "mean_km": 88.02511780821918
+  },
+  "yearly_records": 57,
+  "output_file": "C:\\S2\\TESIS\\DATA GEMPA\\usgs_earthquake_data\\jawa_barat_analysis\\earthquakes_jawa_barat_1900_2026.csv"
+}

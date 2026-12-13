@@ -1,0 +1,4 @@
+model,jumlah_cluster,jumlah_noise,persentase_noise,total_data
+DBSCAN,1,18,0.29,6269
+ST-DBSCAN,1,18,0.29,6269
+HDBSCAN,74,2240,35.73,6269

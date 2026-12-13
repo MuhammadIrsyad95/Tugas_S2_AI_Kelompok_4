@@ -1,0 +1,4 @@
+model,n_clusters,n_noise,noise_pct,n_clustered,size_min,size_median,size_max
+DBSCAN,1,11,0.21,5322,5322,5322.0,5322
+ST-DBSCAN,63,4451,83.46,882,4,6.0,377
+HDBSCAN,60,1789,33.55,3544,10,22.0,641

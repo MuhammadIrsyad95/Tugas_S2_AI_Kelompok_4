@@ -1,0 +1,32 @@
+# Parameter proyek UTS AI. Dibaca oleh config/config.py.
+
+study_area:
+  # filter wilayah = bounding box geografis (derajat)
+  bbox: {lon_min: 104, lon_max: 115, lat_min: -10, lat_max: -5}
+  # boundary 6 provinsi hanya dipakai sebagai garis peta (visualisasi), bukan untuk filtering
+  province_iso: [ID-BT, ID-JK, ID-JB, ID-JT, ID-YO, ID-JI]   # Banten, DKI Jakarta, Jawa Barat, Jawa Tengah, DI Yogyakarta, Jawa Timur
+
+source:
+  # dataset & boundary sumber (HANYA DIBACA)
+  global_csv: "../DATA GEMPA/usgs_earthquake_data/earthquakes_global_all.csv"
+  boundary: "../DATA GEMPA/usgs_earthquake_data/java_boundary.geojson"
+  # provinsi lain (ADM1 yang sama, GeoBoundaries) hanya sebagai latar daratan di peta (Sumatra, Bali, dst.)
+  context_land: "../DATA GEMPA/usgs_earthquake_data/indonesia_adm1_temp.geojson"
+  chunk_size: 250000
+
+clustering:                    # parameter awal sesuai laporan UTS
+  earth_radius_km: 6371.0088
+  dbscan:    {eps_km: 50, min_samples: 5}
+  st_dbscan: {eps_km: 50, eps_days: 30, min_samples: 5}
+  hdbscan:   {min_cluster_size: 10, min_samples: 5}
+
+forecasting:
+  grid_deg: 0.5
+  train_end: "2015-12-31"
+  test_start: "2016-01-01"
+  target_mag: 4.5
+  train_start_year: 1973       # tahun pertama contoh training (riwayat sebelumnya tetap dipakai untuk fitur)
+  rf_n_estimators: 300
+  rf_min_samples_leaf: 5
+  rf_threshold: 0.5            # probabilitas minimal sebuah sel ditandai "peluang tinggi"
+  random_seed: 42

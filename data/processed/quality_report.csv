@@ -1,0 +1,19 @@
+item,nilai
+sumber_dataset,C:\S2\TESIS\DATA GEMPA\usgs_earthquake_data\earthquakes_global_all.csv
+wilayah,"bounding box lon 104..115, lat -10..-5"
+record_sumber,4911355
+record_di_dalam_bbox,5333
+tipe_kejadian_di_bbox,earthquake=5333
+record_bukan_earthquake_dibuang,0
+record_duplikat_id,0
+id_kosong,0
+waktu_tidak_valid_dibuang,0
+record_akhir,5333
+waktu_awal,1903-02-27 00:43:00+00:00
+waktu_akhir,2026-10-13 04:00:15.768000+00:00
+magnitudo_kosong,200
+magnitudo_aneh(<0 atau >10),0
+kedalaman_kosong,1
+kedalaman_negatif,0
+jumlah_kolom,22
+kolom,"time, latitude, longitude, depth, mag, magType, nst, gap, dmin, rms, net, id, updated, place, type, horizontalError, depthError, magError, magNst, status, locationSource, magSource"

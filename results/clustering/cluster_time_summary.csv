@@ -1,0 +1,4 @@
+model,median_duration_days,mean_duration_days,max_duration_days,clusters_within_30_days,first_clustered_event,last_clustered_event
+DBSCAN,45154.1,45154.1,45154.1,0,1903-02-27 00:43:00+00:00,2026-10-13 04:00:15.768000+00:00
+ST-DBSCAN,34.2,34.0,97.3,29,1984-02-28 05:13:14.460000+00:00,2026-10-12 11:58:08.604000+00:00
+HDBSCAN,19654.1,23537.8,41605.6,0,1910-07-07 08:16:42.160000+00:00,2026-10-13 04:00:15.768000+00:00
